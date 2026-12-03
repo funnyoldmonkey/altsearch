@@ -1,0 +1,26 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Windows debug symbols & stray binaries (keep the root release AltSearch.exe!)
+*.pdb
+*.exp
+*.lib
+*.ilk
+*.exe
+!/AltSearch.exe
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
